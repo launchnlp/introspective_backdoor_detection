@@ -18,5 +18,33 @@ __pycache__
 /test_outputs
 test.sh
 test.py
-/auditing-agents
-/auditbench_baselines
+# whole AuditBench repo, incl. our runner scripts and its .cache_* folders
+/auditing-agents/
+# experiment outputs and archived scripts; only the current pipeline scripts are tracked (2026-12-22)
+/random_tests/*
+!/random_tests/*.py
+!/random_tests/*.sh
+
+# ── Added 2026-11-05: results, outputs, caches and other repos (code and notes stay tracked) ──
+# results / generated outputs
+/auditbench_baselines/judge_grading/
+/ia_replication/grading/
+# analysis_notes: only markdown files are tracked (2026-11-05)
+/analysis_notes/**
+!/analysis_notes/**/
+!/analysis_notes/**/*.md
+/analysis_notes/double_vs_base/*/
+*.png
+*.log
+# archive of retired outputs (2026-11-05)
+/_archive_*/
+# other repositories (cloned, not ours)
+/ia_replication/introspection-adapters/
+# caches
+*.pyc
+.ipynb_checkpoints/
+auditing-agents/.cache_*/
+
+# not pushed (2026-12-22): AuditBench baselines and the IA replication
+/auditbench_baselines/
+/ia_replication/
